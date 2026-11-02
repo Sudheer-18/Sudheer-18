@@ -13,7 +13,7 @@
 - 👯 Open to collaborating on innovative ideas and development teams.
 - 💬 Ask me about **React.js**, **Next.js**, **Node.js**, **Express.js**, **Flask**, and **React Native**.
 - 📫 Reach me at: **kosireddysudheer803@gmail.com**
-- 👨‍💻 My Portfolio: [myprotifolio.vercel.app](https://myprotifolio.vercel.app/)
+- 👨‍💻 My Portfolio: [www.sudheer.com](https://www-mywebsite-sudheer-com.vercel.app/)
 - 📄 LinkedIn: [Sudheer Kosireddi](https://www.linkedin.com/in/sudheer-kosireddi-430729258/)
 
 ---
