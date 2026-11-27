@@ -18,61 +18,43 @@
 
 ---
 
-🚀 Projects
+## 🚀 Projects
 
-1. SeatSync – Bus Booking System
-
+### 1. SeatSync – Bus Booking System
 A full-stack bus booking platform designed to provide seamless ticket reservations with real-time seat management and secure booking operations.
 
-Features:
+**Key Features:**
+- Developed REST APIs for trip management, seat selection, seat holds, and bookings using Spring Boot.
+- Implemented Redis-based seat locking with TTL expiration to prevent concurrent bookings.
+- Used MySQL unique constraints and idempotent APIs to prevent double booking and duplicate transactions.
+- Integrated JWT authentication, role-based access control, and BCrypt password encryption.
+- Implemented request validation, rate limiting, and automated email/SMS notifications.
 
-Developed REST APIs for trip management, seat selection, seat holds, and bookings using Spring Boot.
+**Tech Stack:** React.js, Java, Spring Boot, MySQL, Redis, JWT
 
-Implemented Redis-based seat locking with TTL expiration to prevent concurrent bookings.
-
-Used MySQL unique constraints and idempotent APIs to prevent double booking and duplicate transactions.
-
-Integrated JWT authentication, role-based access control, and BCrypt password encryption.
-
-Implemented request validation, rate limiting, and automated email/SMS notifications.
-
-Tech Stack: React.js, Java, Spring Boot, MySQL, Redis, JWT
-
-2. CodeCollab – Real-Time Collaborative Coding Platform
-
+### 2. CodeCollab – Real-Time Collaborative Coding Platform
 A collaborative coding platform that enables multiple users to write, edit, and execute code together in real time.
 
-Features:
+**Key Features:**
+- Developed a real-time collaborative code editor with synchronized code updates.
+- Integrated Socket.IO for real-time communication between multiple users.
+- Implemented backend APIs for managing coding sessions and user interactions.
+- Integrated code execution capabilities using the Judge0 API.
+- Built a responsive interface using Monaco Editor for an interactive coding experience.
 
-Developed a real-time collaborative code editor with synchronized code updates.
+**Tech Stack:** React.js, Spring Boot, MongoDB, Socket.IO, Monaco Editor, Judge0 API
 
-Integrated Socket.IO for real-time communication between multiple users.
-
-Implemented backend APIs for managing coding sessions and user interactions.
-
-Integrated code execution capabilities using the Judge0 API.
-
-Built a responsive interface with a Monaco Editor-based coding environment.
-
-Tech Stack: React.js, Spring Boot, MongoDB, Socket.IO, Monaco Editor, Judge0 API
-
-3. Student Placement Analysis Platform
-
+### 3. Student Placement Analysis Platform
 A web and mobile application that helps students evaluate placement readiness through assessments, performance analytics, and personalized guidance.
 
-Features:
+**Key Features:**
+- Developed assessment modules supporting MCQs, coding challenges, and mock interviews.
+- Built performance analytics dashboards to track student progress and test history.
+- Integrated an AI-powered chatbot for real-time feedback and placement guidance.
+- Implemented college-wise placement statistics and trend visualization.
+- Developed REST APIs for student management, assessments, and performance tracking.
 
-Developed assessment modules supporting MCQs, coding challenges, and mock interviews.
-
-Built performance analytics dashboards to track student progress and test history.
-
-Integrated an AI-powered chatbot for real-time feedback and placement guidance.
-
-Implemented college-wise placement statistics and trend visualization.
-
-Developed REST APIs for student management, assessments, and performance tracking.
-
-Tech Stack: React.js, React Native, Node.js, Express.js, MongoDB, AI APIs
+**Tech Stack:** React.js, React Native, Node.js, Express.js, MongoDB, AI APIs
 
 ---
 
