@@ -18,32 +18,61 @@
 
 ---
 
-### 🚀 Projects
+🚀 Projects
 
-#### 1. **Blood Donation Portal**
-A web platform that connects blood donors and recipients using location-based search and instant communication.
+1. SeatSync – Bus Booking System
 
-**Features:**
-- Real-time map showing available donors in your college and nearby areas.
-- Dashboard displaying statistics like total donations, number of student donors, and donation history.
-- SMS/email alerts for emergency blood requests.
+A full-stack bus booking platform designed to provide seamless ticket reservations with real-time seat management and secure booking operations.
 
-#### 2. **Student Analysis & Placement Predictor**
-A web + mobile application providing insights into placement readiness and student performance.
+Features:
 
-**Features:**
-- Comprehensive test system including **MCQs**, **coding rounds**, and **mock interviews**.
-- Performance analytics and test history.
-- Smart chatbot that gives real-time feedback and guidance.
-- College-wise placement stats and trend visualization.
+Developed REST APIs for trip management, seat selection, seat holds, and bookings using Spring Boot.
 
-#### 3. **Memory Card Game**
-An interactive memory game to boost focus and recall by matching card pairs.
+Implemented Redis-based seat locking with TTL expiration to prevent concurrent bookings.
 
-**Features:**
-- Multiple difficulty levels with increasing card counts.
-- Timer and scoring system.
-- Fully responsive for both desktop and mobile.
+Used MySQL unique constraints and idempotent APIs to prevent double booking and duplicate transactions.
+
+Integrated JWT authentication, role-based access control, and BCrypt password encryption.
+
+Implemented request validation, rate limiting, and automated email/SMS notifications.
+
+Tech Stack: React.js, Java, Spring Boot, MySQL, Redis, JWT
+
+2. CodeCollab – Real-Time Collaborative Coding Platform
+
+A collaborative coding platform that enables multiple users to write, edit, and execute code together in real time.
+
+Features:
+
+Developed a real-time collaborative code editor with synchronized code updates.
+
+Integrated Socket.IO for real-time communication between multiple users.
+
+Implemented backend APIs for managing coding sessions and user interactions.
+
+Integrated code execution capabilities using the Judge0 API.
+
+Built a responsive interface with a Monaco Editor-based coding environment.
+
+Tech Stack: React.js, Spring Boot, MongoDB, Socket.IO, Monaco Editor, Judge0 API
+
+3. Student Placement Analysis Platform
+
+A web and mobile application that helps students evaluate placement readiness through assessments, performance analytics, and personalized guidance.
+
+Features:
+
+Developed assessment modules supporting MCQs, coding challenges, and mock interviews.
+
+Built performance analytics dashboards to track student progress and test history.
+
+Integrated an AI-powered chatbot for real-time feedback and placement guidance.
+
+Implemented college-wise placement statistics and trend visualization.
+
+Developed REST APIs for student management, assessments, and performance tracking.
+
+Tech Stack: React.js, React Native, Node.js, Express.js, MongoDB, AI APIs
 
 ---
 
