@@ -9,9 +9,9 @@
 ### 💫 About Me
 
 - 🔭 Currently working on exciting full-stack and mobile app projects.
-- 🌱 Learning: **React Native**, **Flask**, **Java**, **C++**, **Python**, and **Data Structures & Algorithms**.
+- 🌱 Currently Learning: Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Agents (Agentic AI).
 - 👯 Open to collaborating on innovative ideas and development teams.
-- 💬 Ask me about **React.js**, **Next.js**, **Node.js**, **Express.js**, **Flask**, and **React Native**.
+- 💬 Ask me about **React.js**, **Next.js**, **Node.js**, **Express.js**, **Spring Boot**, and **React Native**.
 - 📫 Reach me at: **kosireddysudheer803@gmail.com**
 - 👨‍💻 My Portfolio: [www.sudheer.com](https://www-mywebsite-sudheer-com.vercel.app/)
 - 📄 LinkedIn: [Sudheer Kosireddi](https://www.linkedin.com/in/sudheer-kosireddi-430729258/)
