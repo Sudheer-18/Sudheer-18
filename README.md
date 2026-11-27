@@ -111,8 +111,8 @@ Tech Stack: React.js, React Native, Node.js, Express.js, MongoDB, AI APIs
 
 ### 📊 GitHub Stats
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=kosireddisudheer&theme=dark&hide_border=false)
+![](https://github-readme-streak-stats.herokuapp.com/?user=Sudheer-18&theme=dark&hide_border=false)
 
-![Profile Views](https://komarev.com/ghpvc/?username=kosireddisudheer)
+![Profile Views](https://komarev.com/ghpvc/?username=Sudheer-18)
 
 ---
