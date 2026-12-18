@@ -58,6 +58,43 @@ A web and mobile application that helps students evaluate placement readiness th
 
 ---
 
+## 🏆 Coding Profiles
+
+> **1,929+ problems solved** across LeetCode, Codeforces, CodeChef, GeeksforGeeks and HackerRank.
+
+| Platform | Username | Solved | Rating | Max Rating | Contests |
+|:--|:--|:-:|:-:|:-:|:-:|
+| [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/sudheer_18) | sudheer_18 | **694** | 1568 | 1611 | 60 |
+| [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/sudheer1718) | sudheer1718 | **223** | 1517 (2★) | 1533 | 47 |
+| [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/sudheer_13) | sudheer_13 | **22** | 1090 | 1090 | 5 |
+| [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/kosireddys5w2f) | kosireddys5w2f | **234** | – | – | – |
+| [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/22P31A0424) | 22P31A0424 | **756** | – | – | – |
+
+### 🔹 LeetCode
+![Easy](https://img.shields.io/badge/Easy-357-00b8a3?style=flat-square)
+![Medium](https://img.shields.io/badge/Medium-303-ffc01e?style=flat-square)
+![Hard](https://img.shields.io/badge/Hard-34-ef4743?style=flat-square)
+![Global Rank](https://img.shields.io/badge/Global%20Rank-261923-blue?style=flat-square)
+
+### 🔹 CodeChef
+![Global Rank](https://img.shields.io/badge/Global%20Rank-23166-blue?style=flat-square)
+![Country Rank](https://img.shields.io/badge/Country%20Rank-21889-orange?style=flat-square)
+![Stars](https://img.shields.io/badge/Stars-2★-yellow?style=flat-square)
+
+### 🔹 GeeksforGeeks
+![Easy](https://img.shields.io/badge/Easy-120-00b8a3?style=flat-square)
+![Medium](https://img.shields.io/badge/Medium-104-ffc01e?style=flat-square)
+![Hard](https://img.shields.io/badge/Hard-10-ef4743?style=flat-square)
+
+### 🔹 HackerRank
+**Badges:** Problem Solving • C++ • Java • Python • Days of JS • C
+
+**Certifications (2):** [Certificate 1](https://www.hackerrank.com/certificates/e66112023a55) | [Certificate 2](https://www.hackerrank.com/certificates/f826521b8c1a)
+
+<sub>Data fetched from my [Coding Profile API](https://coding-profile-service-v2-0.onrender.com/).</sub>
+
+---
+
 ### 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudheer-kosireddi-430729258/)
